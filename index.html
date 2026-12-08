@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mummys’ Store | Curated Home & Everyday Essentials — Varanasi</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="#home" class="brand-wordmark">Mummys’ Store</a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">&#9776;</button>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact" class="nav-cta">Order / Inquiry</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Homepage Banner -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="pill-badge">Local Retail &amp; Home Delivery &bull; Varanasi</span>
+          <h1>Thoughtfully Curated Essentials for Every Indian Home.</h1>
+          <p class="hero-lead">
+            From pure kitchen staples and handcrafted home decor to festive gift hampers—sourced with care, priced honestly, and delivered across Varanasi.
+          </p>
+          <div class="hero-buttons">
+            <a href="#products" class="btn btn-primary">Explore Catalog</a>
+            <a href="#contact" class="btn btn-secondary">Place a Quick Inquiry</a>
+          </div>
+          <div class="trust-strip">
+            <div class="trust-item">
+              <strong>100%</strong>
+              <span>Quality Checked</span>
+            </div>
+            <div class="trust-item">
+              <strong>Same-Day</strong>
+              <span>Local Varanasi Dispatch</span>
+            </div>
+            <div class="trust-item">
+              <strong>Direct</strong>
+              <span>WhatsApp &amp; Call Support</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card-panel">
+          <div class="feature-highlight">
+            <span class="highlight-label">Store Highlights</span>
+            <h3>Why Families Shop With Us</h3>
+            <ul class="checklist">
+              <li>Handpicked household, kitchen &amp; lifestyle items</li>
+              <li>Custom festive &amp; wedding gift hampers on order</li>
+              <li>Transparent pricing with zero hidden delivery markups</li>
+              <li>Easy direct ordering via inquiry form or WhatsApp</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="section section-alt">
+      <div class="container about-grid">
+        <div>
+          <span class="section-tag">About Us</span>
+          <h2>Rooted in Trust, Built for Modern Convenience</h2>
+          <p>
+            <strong>Mummys’ Store</strong> started as a family-run local initiative in Varanasi with a simple goal: making dependable, everyday home and kitchen essentials easy to browse and order without the guesswork of crowded marketplaces.
+          </p>
+          <p>
+            Whether you are restocking monthly pantry favorites, picking out thoughtful home accents, or putting together custom gift boxes for family celebrations, every item in our catalog is personally inspected before it reaches your doorstep.
+          </p>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat-box">
+            <h3>Personal Curation</h3>
+            <p>Every product batch is vetted for durability, freshness, and everyday utility.</p>
+          </div>
+          <div class="stat-box">
+            <h3>Neighborhood Service</h3>
+            <p>Fast local coordination across Bhelupur, Lanka, Sigra, and nearby Varanasi localities.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products / Services Section -->
+    <section id="products" class="section">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-tag">Our Catalog</span>
+            <h2>Featured Products &amp; Collections</h2>
+          </div>
+
+          <!-- Interactive Category Filter -->
+          <div class="filter-bar" role="group" aria-label="Filter products by category">
+            <button class="filter-btn active" data-filter="all">All Items</button>
+            <button class="filter-btn" data-filter="kitchen">Kitchen &amp; Pantry</button>
+            <button class="filter-btn" data-filter="home">Home &amp; Living</button>
+            <button class="filter-btn" data-filter="gifting">Festive Gifting</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+          <article class="product-card" data-category="kitchen">
+            <div class="card-badge">Kitchen &amp; Pantry</div>
+            <h3>Artisanal Spice &amp; Masala Box Set</h3>
+            <p>Airtight stainless-steel and wooden masala organizers paired with fresh whole spices.</p>
+            <div class="card-footer">
+              <span class="price">₹499 – ₹899</span>
+              <a href="#contact" class="inquire-link" data-product="Artisanal Spice & Masala Box Set">Inquire &rarr;</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="home">
+            <div class="card-badge">Home &amp; Living</div>
+            <h3>Handloom Cotton Table &amp; Cushion Set</h3>
+            <p>Breathable, colorfast woven runners and cushion covers crafted for daily comfort.</p>
+            <div class="card-footer">
+              <span class="price">₹599 – ₹1,199</span>
+              <a href="#contact" class="inquire-link" data-product="Handloom Cotton Table & Cushion Set">Inquire &rarr;</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="gifting">
+            <div class="card-badge">Festive Gifting</div>
+            <h3>Custom Festive &amp; Pooja Gift Hamper</h3>
+            <p>Curated brass diyas, dry fruit jars, and scented essentials packed in reusable gift boxes.</p>
+            <div class="card-footer">
+              <span class="price">₹799 – ₹1,999</span>
+              <a href="#contact" class="inquire-link" data-product="Custom Festive & Pooja Gift Hamper">Inquire &rarr;</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="kitchen">
+            <div class="card-badge">Kitchen &amp; Pantry</div>
+            <h3>Borosilicate Pantry Storage Jars (Set of 4)</h3>
+            <p>Moisture-sealed glass containers with bamboo lids for pulses, tea, coffee, and snacks.</p>
+            <div class="card-footer">
+              <span class="price">₹649</span>
+              <a href="#contact" class="inquire-link" data-product="Borosilicate Pantry Storage Jars">Inquire &rarr;</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="home">
+            <div class="card-badge">Home &amp; Living</div>
+            <h3>Pure Brass Urli &amp; Decor Accent</h3>
+            <p>Traditional Banarasi-inspired brass centerpiece ideal for living rooms and entrance decor.</p>
+            <div class="card-footer">
+              <span class="price">₹949</span>
+              <a href="#contact" class="inquire-link" data-product="Pure Brass Urli & Decor Accent">Inquire &rarr;</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="gifting">
+            <div class="card-badge">Festive Gifting</div>
+            <h3>Bulk Return-Gift Bundles</h3>
+            <p>Customizable compact gift packs for family functions, housewarmings, and community events.</p>
+            <div class="card-footer">
+              <span class="price">Custom Quote</span>
+              <a href="#contact" class="inquire-link" data-product="Bulk Return-Gift Bundles">Inquire &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section section-alt">
+      <div class="container">
+        <span class="section-tag">Customer Feedback</span>
+        <h2>What Local Customers Say</h2>
+
+        <div class="testimonial-grid">
+          <blockquote class="testimonial-card">
+            <p>“Ordered three festive hampers for Diwali—the packaging was neat, the brass items felt sturdy, and delivery in Bhelupur arrived the very same evening.”</p>
+            <footer>&mdash; <strong>Ananya Sharma</strong>, Varanasi</footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p>“The glass storage jars and kitchen organizers are great value for money. Much easier than hunting across multiple shops in the market.”</p>
+            <footer>&mdash; <strong>Rajeshwari Devi</strong>, Sigra, Varanasi</footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p>“Super responsive on WhatsApp when we needed custom return gifts on short notice. Highly recommended for reliable local service.”</p>
+            <footer>&mdash; <strong>Prashant Tiwari</strong>, Lanka, Varanasi</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Inquiry Section -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-tag">Contact &amp; Orders</span>
+          <h2>Send an Order or Product Inquiry</h2>
+          <p>
+            Have a question about product availability, bulk pricing, or same-day delivery in Varanasi? Fill out the inquiry form and we will get back to you promptly.
+          </p>
+
+          <ul class="contact-details">
+            <li><strong>Store Location:</strong> Bhelupur, Varanasi, Uttar Pradesh 221010</li>
+            <li><strong>Store Hours:</strong> Monday – Saturday, 10:00 AM – 8:30 PM</li>
+            <li><strong>Website:</strong> mummys.store</li>
+            <li><strong>Order Support:</strong> Direct Inquiry &amp; Local Dispatch</li>
+          </ul>
+        </div>
+
+        <div class="form-card">
+          <form id="inquiry-form">
+            <div class="form-group">
+              <label for="cust-name">Full Name</label>
+              <input type="text" id="cust-name" placeholder="Enter your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="cust-phone">Phone / WhatsApp Number</label>
+              <input type="tel" id="cust-phone" placeholder="+91 98XXX XXXXX" required />
+            </div>
+
+            <div class="form-group">
+              <label for="cust-item">Product or Inquiry Type</label>
+              <input type="text" id="cust-item" placeholder="e.g., Festive Gift Hamper / Kitchen Jars" required />
+            </div>
+
+            <div class="form-group">
+              <label for="cust-msg">Message &amp; Delivery Locality</label>
+              <textarea id="cust-msg" rows="3" placeholder="Quantity, delivery area in Varanasi, or questions..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Submit Inquiry</button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>&copy; 2026 Mummys’ Store, Varanasi. All rights reserved.</p>
+      <a href="#top" class="back-top">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Interactive Filtering, Auto-Fill Product Inquiry & Mobile Menu Script -->
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    // Category filter buttons
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const productCards = document.querySelectorAll('.product-card');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const selected = btn.getAttribute('data-filter');
+        productCards.forEach((card) => {
+          const category = card.getAttribute('data-category');
+          if (selected === 'all' || category === selected) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Auto-fill inquiry field when clicking "Inquire ->" on any product
+    document.querySelectorAll('.inquire-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        const productName = link.getAttribute('data-product');
+        const itemInput = document.getElementById('cust-item');
+        if (itemInput && productName) {
+          itemInput.value = productName;
+        }
+      });
+    });
+
+    // Form submission feedback
+    document.getElementById('inquiry-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('cust-name').value;
+      const item = document.getElementById('cust-item').value;
+      const status = document.getElementById('form-status');
+      status.textContent = `Thank you, ${name}! Your inquiry for "${item}" has been received. We will contact you shortly.`;
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
